@@ -20,7 +20,10 @@
         </p>
         <div class="hero-actions">
             <a href="{{ url_for('register') }}" class="btn-primary btn-lg">Create free account</a>
-            <a href="#features" class="btn-primary btn-lg">See how it works</a>
+            {# Placeholder video: change data-video-id (and the href) to the real YouTube video ID #}
+            <a href="https://www.youtube.com/watch?v=jNQXAC9IVRw"
+               class="btn-primary btn-lg"
+               data-video-id="jNQXAC9IVRw">See how it works</a>
         </div>
     </div>
 
@@ -97,5 +100,17 @@
         <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
     </div>
 </section>
+
+<dialog class="video-modal" id="video-modal" aria-label="How Spendly works">
+    <div class="video-modal-content">
+        <button type="button" class="video-modal-close" aria-label="Close video">&times;</button>
+        <div class="video-frame">
+            <iframe title="How Spendly works"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+        </div>
+    </div>
+</dialog>
 
 {% endblock %}
